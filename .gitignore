@@ -1,0 +1,11 @@
+# Compiled binaries and large media tools (published via GitHub Releases)
+*.exe
+*.zip
+tools/*.exe
+_dist/
+_installer_stage/
+_setup_zip_stage/
+_tmp*/
+_payload.zip
+Thumbs.db
+.DS_Store
