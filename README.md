@@ -1,6 +1,10 @@
 # All In One Downloader (Windows)
 
-A lightweight, standalone Windows desktop application (C# / WPF) to download **YouTube** and **public Spotify** playlists, albums, videos, and songs in 1 click—with live per-song percentage tracking, Pause & Resume, auto-organized save folders, and dedicated Keypad Phone formats.
+**YouTube Playlist Downloader** • **Spotify Playlist Downloader** • **Keypad Phone (3GP / 240p MP4 / MP3 / AMR) Downloader**
+
+`#youtube-playlist-downloader` `#spotify-playlist-downloader` `#keypad-phone-downloader` `#3gp-converter` `#mp3-downloader` `#mp4-downloader` `#all-in-one-downloader` `#windows-software`
+
+A lightweight, standalone Windows desktop application (C# / WPF) to download **YouTube** and **public Spotify** playlists, albums, videos, and songs in 1 click—with live per-song percentage tracking, Pause & Resume, auto-organized save folders, and dedicated **Keypad Phone** formats (Nokia, JioPhone, Itel, Lava, Samsung Guru, KaiOS, and classic feature phones).
 
 > **Note:** Built with `.NET Framework 4.x` (`csc.exe`), `yt-dlp`, `FFmpeg`, and `Deno` — no Python installation required. For Spotify links, public track metadata is matched against publicly available non-DRM YouTube streams.
 
@@ -45,3 +49,9 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 # 4. (Optional) Build Windows Setup Installer & ZIP
 powershell -ExecutionPolicy Bypass -File .\build_installer.ps1
 ```
+
+---
+
+## Tags
+
+`#youtube-playlist-downloader` `#spotify-playlist-downloader` `#keypad-phone` `#keypad-phone-downloader` `#3gp` `#mp3` `#mp4` `#all-in-one-downloader` `#windows` `#yt-dlp`
